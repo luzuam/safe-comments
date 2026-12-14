@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f4f5f7;
+  color: #1f2430;
+}
+
+.header {
+  background: #1f6f5c;
+  color: #fff;
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.hint {
+  font-weight: 400;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #c9cdd6;
+  border-radius: 8px;
+  font: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #1f6f5c;
+  outline-offset: 1px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.char-counter {
+  margin-top: 4px;
+  text-align: right;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.char-counter.over {
+  color: #b42318;
+  font-weight: 600;
+}
+
+.error {
+  min-height: 1.4em;
+  margin: 0 0 10px;
+  color: #b42318;
+  font-size: 0.95rem;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #1f6f5c;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #185846;
+}
+
+.board h2 {
+  margin: 28px 0 14px;
+  font-size: 1.2rem;
+}
+
+.comments {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comment {
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.comment__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.comment__num {
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.comment__name {
+  font-weight: 700;
+}
+
+.comment__time {
+  margin-left: auto;
+  color: #6b7280;
+  font-size: 0.8rem;
+}
+
+.comment__text {
+  margin: 0 0 10px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.comment__delete {
+  padding: 5px 12px;
+  border: 1px solid #e3b4ae;
+  border-radius: 6px;
+  background: #fff;
+  color: #b42318;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.comment__delete:hover {
+  background: #fdeceb;
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: #6b7280;
+}
